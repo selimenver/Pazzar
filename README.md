@@ -1,3 +1,23 @@
+# How to run my project:
+- You must have JDK 25 or >=25
+- MYSQL server
+- Git to clone the repostiory
+
+do git clone https://github.com/selimenver/Pazzar.git
+cd pazzar
+
+start your mysql server like this with xampp:
+CREATE DATABASE pazzar;
+
+application.properties must have:
+spring.datasource.url=jdbc:mysql://localhost:3306/pazzar
+spring.datasource.username=root
+spring.datasource.password=
+
+on windows just do .\mvnw.cmd spring-boot:run
+once it starts, visit your localhost: http://localhost:8080/
+
+
 ## Inspiration
 I basically inspired from a Turkish marketplace website called trendyol, i like the basic interface where you can access everything.
 ## What it does
@@ -17,3 +37,4 @@ I learned to build:
 RESTFUL apis with spring boot, Structure applications using controllers, services, repositories, and DTO, using spring JPA, implementing authorization with spring security, connecting frontend to backend, and how fullstack applications work under the hood.
 ## What's next for PAZZAR
 I think i could add an actual checkout system, though i have no idea how to do that at the moment.
+
